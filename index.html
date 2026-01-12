@@ -15,7 +15,10 @@
       --font-main: 'Inter', system-ui, sans-serif;
     }
 
-    * { box-sizing: border-box; }
+    * { 
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
 
     body {
       margin: 0;
@@ -48,9 +51,43 @@
     }
 
     .logo-text {
-      width: 200px;
+      width: 250px;
       margin-top: 10px;
       height: auto;
+    }
+
+    /* ---- NAVIGATION ---- */
+    nav {
+      position: sticky;
+      top: 0;
+      background: var(--bg);
+      padding: 15px 0;
+      margin-bottom: 30px;
+      border-bottom: 2px solid var(--brand);
+      z-index: 1000;
+    }
+
+    .nav-container {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .nav-link {
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.3s ease;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .nav-link:hover {
+      color: var(--brand);
     }
 
     /* ---- DESCRIPTION ---- */
@@ -229,6 +266,16 @@
       <img src="h3lpstext.PNG" alt="H3LPS Company Name" class="logo-text">
     </header>
 
+    <nav>
+      <div class="nav-container">
+        <a href="#what-we-offer" class="nav-link">What We Offer</a>
+        <a href="#our-team" class="nav-link">Our Team</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#our-work" class="nav-link">Our Work</a>
+        <a href="#contact" class="nav-link">Contact Us</a>
+      </div>
+    </nav>
+
     <main>
 
       <div class="description-box">
@@ -237,14 +284,14 @@
         </p>
       </div>
 
-      <div style="margin-bottom:60px; text-align:center;">
+      <div id="what-we-offer" style="margin-bottom:60px; text-align:center;">
         <div class="section-title">What We Offer</div>
         <div style="font-size:1.1rem; color:var(--text-main); max-width: 600px; margin: 0 auto; line-height: 1.5;">
           Tailored low cost tech solutions to aid caregiving businesses with their everyday needs.
         </div>
       </div>
 
-      <div class="team-section">
+      <div id="our-team" class="team-section">
         <div class="section-title">Our Team</div>
 
         <div class="team-grid">
@@ -335,12 +382,12 @@
         </div>
       </div>
 
-      <div style="margin-top:60px; text-align:center;">
+      <div id="testimonials" style="margin-top:60px; text-align:center;">
         <div class="section-title">Testimonials</div>
         <div style="font-size:1.1rem; color:var(--text-muted);">Coming Soon</div>
       </div>
 
-      <div style="margin-top:60px; text-align:center;">
+      <div id="our-work" style="margin-top:60px; text-align:center;">
         <div class="section-title">Our Work</div>
 
         <div class="product-card">
@@ -377,7 +424,7 @@
         </div>
       </div>
 
-      <div style="margin-top:60px; text-align:center;">
+      <div id="contact" style="margin-top:60px; text-align:center;">
         <div class="section-title">Contact Us</div>
         <div style="font-size:1.1rem; color:var(--text-main);">
           h3lpsco@gmail.com
