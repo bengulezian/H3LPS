@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>H3LPS</title>
+
+  <style>
+    :root {
+      --brand: #b8ccc4;
+      --bg: #a0b9b0;
+      --card-bg: #ffffff;
+      --text-main: #2a2a2a;
+      --text-muted: #6b6b6b;
+      --font-main: 'Inter', system-ui, sans-serif;
+    }
+
+    * { 
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-main);
+      background-color: var(--bg);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 900px;
+      text-align: center;
+    }
+
+    header {
+      margin-bottom: 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .logo-img {
+      width: 160px;
+      margin-bottom: 10px;
+    }
+
+    .logo-text {
+      width: 250px;
+      margin-top: 10px;
+      height: auto;
+    }
+
+    /* ---- NAVIGATION ---- */
+    nav {
+      position: sticky;
+      top: 0;
+      background: var(--bg);
+      padding: 15px 0;
+      margin-bottom: 30px;
+      border-bottom: 2px solid var(--brand);
+      z-index: 1000;
+    }
+
+    .nav-container {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .nav-link {
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.3s ease;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .nav-link:hover {
+      color: var(--brand);
+    }
+
+    /* ---- DESCRIPTION ---- */
+    .description-box {
+      margin: 0 auto 50px;
+      text-align: center;
+      max-width: 650px;
+      line-height: 1.6;
+      font-size: 1.2rem;
+      font-weight: 500;
+    }
+
+    /* ---- SECTION TITLE ---- */
+    .section-title {
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: #ffffff;
+      margin-bottom: 20px;
+      border-bottom: 2px solid var(--brand);
+      padding-bottom: 6px;
+      font-weight: 700;
+      display: inline-block;
+    }
+
+    /* ---- TEAM SECTION ---- */
+    .team-section {
+      text-align: left;
+      margin-bottom: 60px;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .member-card {
+      background: var(--card-bg);
+      border: 2px solid var(--brand);
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .member-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0px 6px 14px rgba(0,0,0,0.08);
+    }
+
+    /* Added style for the member image */
+    .member-img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin: 0 auto 10px;
+      border: 2px solid var(--brand);
+    }
+    
+    .member-name {
+      font-weight: 700;
+      font-size: 1.1rem;
+      margin-bottom: 6px;
+    }
+
+    .member-role {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      line-height: 1.4;
+    }
+
+    .member-link {
+      margin-top: auto;
+    }
+
+    .member-link a {
+      color: var(--brand);
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .member-link a:hover {
+      text-decoration: underline;
+    }
+
+    /* ---- PRODUCT CAROUSEL ---- */
+    .product-card {
+      max-width: 500px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border: 2px solid var(--brand);
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
+    }
+
+    .carousel {
+      position: relative;
+      overflow: hidden;
+      border-radius: 12px;
+      touch-action: pan-y; 
+    }
+
+    .carousel-track {
+      display: flex;
+      transition: transform 0.4s ease-in-out;
+      width: 100%;
+    }
+
+    .carousel img,
+    .carousel video {
+      width: 100%;
+      flex: 0 0 100%; 
+      display: block;
+      border-radius: 10px;
+      object-fit: cover; 
+      max-height: 400px;
+    }
+
+    .carousel-dots {
+      display: flex;
+      justify-content: center;
+      margin-top: 10px;
+      gap: 8px;
+    }
+
+    .carousel-dots button {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: none;
+      background: #cfcfcf;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .carousel-dots button.active {
+      background: var(--brand);
+    }
+
+    .product-title {
+      font-weight: 700;
+      font-size: 1.2rem;
+      margin: 16px 0 8px;
+    }
+
+    .product-desc {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    footer {
+      margin-top: 60px;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <header>
+      <img src="h3lpslogo.PNG" alt="H3LPS Logo Symbol" class="logo-img">
+      <img src="h3lpstext.PNG" alt="H3LPS Company Name" class="logo-text">
+    </header>
+
+    <nav>
+      <div class="nav-container">
+        <a href="#what-we-offer" class="nav-link">What We Offer</a>
+        <a href="#our-team" class="nav-link">Our Team</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#our-work" class="nav-link">Our Work</a>
+        <a href="#contact" class="nav-link">Contact Us</a>
+      </div>
+    </nav>
+
+    <main>
+
+      <div class="description-box">
+        <p>
+          <i>Because care deserves care.</i>
+        </p>
+      </div>
+
+      <div id="what-we-offer" style="margin-bottom:60px; text-align:center;">
+        <div class="section-title">What We Offer</div>
+        <div style="font-size:1.1rem; color:var(--text-main); max-width: 600px; margin: 0 auto; line-height: 1.5;">
+          Tailored low cost tech solutions to aid caregiving businesses with their everyday needs.
+        </div>
+      </div>
+
+      <div id="our-team" class="team-section">
+        <div class="section-title">Our Team</div>
+
+        <div class="team-grid">
+          <div class="member-card">
+            <img src="ben.png" alt="Benjamin Gulezian" class="member-img">
+            <div class="member-name">Benjamin Gulezian</div>
+            <div class="member-role">Founder</div>
+            <div class="member-link">
+              <a href="https://www.linkedin.com/in/bengulezian/" target="_blank">LinkedIn</a>
+            </div>
+          </div>
+
+          <div class="member-card">
+            <img src="sky.jpeg" alt="Sky Laurent-Kingsley" class="member-img">
+            <div class="member-name">Sky Laurent-Kingsley</div>
+            <div class="member-role">Chief Officer of Operations & Marketing</div>
+            <div class="member-link">
+              <a href="https://www.linkedin.com/in/sky-laurent-kingsley/" target="_blank">LinkedIn</a>
+            </div>
+          </div>
+
+          <div class="member-card">
+            <img src="Max.JPG" alt="Maxwell Gleadow" class="member-img">
+            <div class="member-name">Maxwell Gledow</div>
+            <div class="member-role">Chief Technology Officer</div>
+            <div class="member-link">
+              <a href="https://www.linkedin.com/in/maxwell-gleadow/" target="_blank">LinkedIn</a>
+            </div>
+          </div>
+
+          <div class="member-card">
+            <img src="trev.jpeg" alt="Trevor Gusmini" class="member-img">
+            <div class="member-name">Trevor Gusmini</div>
+            <div class="member-role">Head of Business Management</div>
+            <div class="member-link">
+              <a href="https://www.linkedin.com/in/trevor-gusmini-9873812a2/" target="_blank">LinkedIn</a>
+            </div>
+          </div>
+
+          <div class="member-card">
+            <img src="Dario.jpg" alt="Dario Finocchiaro" class="member-img">
+            <div class="member-name">Dario Finocchiaro</div>
+            <div class="member-role">Lead Software Engineer</div>
+            <div class="member-link">
+              <a href="https://github.com/Dariop8/Robotics-2-project-Dynamic-identification-of-a-robot-with-visco-elastic-joints" target="_blank">
+                Project Link
+              </a>
+            </div>
+          </div>
+
+          <div class="member-card">
+            <div class="member-name">Denilo Semedo</div>
+            <div class="member-role">Lead Robotics Engineer</div>
+            <div class="member-link">
+              <a href="https://www.linkedin.com/in/denilo-semedo/" target="_blank">LinkedIn</a>
+            </div>
+          </div>
+
+          <div class="member-card">
+            <img src="Shrey.jpg" alt="Shreyans Jadhav" class="member-img">
+            <div class="member-name">Shreyans Jadhav</div>
+            <div class="member-role">Lead Electrical Engineer</div>
+          </div>
+
+          <div class="member-card">
+            <img src="Omar.jpg" alt="Omar Dovesi" class="member-img">
+            <div class="member-name">Omar Dovesi</div>
+            <div class="member-role">Lead Machine Learning Engineer</div>
+            <div class="member-link">
+              <a href="https://www.linkedin.com/in/omardovesi/" target="_blank">LinkedIn</a>
+            </div>
+          </div>
+
+          <div class="member-card">
+            <img src="Joey.JPG" alt="Joey Musalli" class="member-img">
+            <div class="member-name">Joey Musalli</div>
+            <div class="member-role">Lead Mechanical Engineer</div>
+            <div class="member-link">
+              <a href="https://www.linkedin.com/in/jmussalli/" target="_blank">LinkedIn</a>
+            </div>
+          </div>
+
+          <div class="member-card">
+            <img src="Dylan.jpg" alt="Dylan MacIntyre" class="member-img">
+            <div class="member-name">Dylan MacIntyre</div>
+            <div class="member-role">Physical Rehabilitation Specialist</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="testimonials" style="margin-top:60px; text-align:center;">
+        <div class="section-title">Testimonials</div>
+        <div style="font-size:1.1rem; color:var(--text-muted);">Coming Soon</div>
+      </div>
+
+      <div id="our-work" style="margin-top:60px; text-align:center;">
+        <div class="section-title">Our Work</div>
+
+        <div class="product-card">
+
+          <div class="carousel" id="doorCarousel">
+            <div class="carousel-track">
+              <img src="doorsens1.png" alt="Door Sensor Image 1">
+              <img src="doorsens2.png" alt="Door Sensor Image 2">
+              <img src="doorsens3.png" alt="Door Sensor Image 3">
+              <video
+                src="doorsensexpl.mp4"
+                loop
+                muted
+                playsinline
+              ></video>
+              <img src="doorsens4.png" alt="Door Sensor Image 4">
+            </div>
+          </div>
+
+          <div class="carousel-dots" id="doorDots">
+            <button class="active"></button>
+            <button></button>
+            <button></button>
+            <button></button>
+            <button></button>
+          </div>
+
+          <div class="product-title">Door Sensor</div>
+          <div class="product-desc">
+            A modular door sensor with a multitude of ways to alert about door usage
+            i.e sound alert, light blink alert, phone alert.
+          </div>
+
+        </div>
+      </div>
+
+      <div id="contact" style="margin-top:60px; text-align:center;">
+        <div class="section-title">Contact Us</div>
+        <div style="font-size:1.1rem; color:var(--text-main);">
+          h3lpsco@gmail.com
+        </div>
+      </div>
+
+    </main>
+
+    <footer>
+      &copy; 2025 H3LPS. All Rights Reserved.
+    </footer>
+  </div>
+
+  <script>
+    const track = document.querySelector('#doorCarousel .carousel-track');
+    const dots = document.querySelectorAll('#doorDots button');
+    let index = 0;
+
+    function updateCarousel() {
+      track.style.transform = `translateX(-${index * 100}%)`;
+
+      dots.forEach((dot, i) =>
+        dot.classList.toggle('active', i === index)
+      );
+
+      // Pause all videos
+      track.querySelectorAll('video').forEach(video => video.pause());
+
+      // Play active video if the current slide is a video
+      const activeSlide = track.children[index];
+      if (activeSlide && activeSlide.tagName === 'VIDEO') {
+        activeSlide.play().catch(e => console.log('Autoplay blocked:', e));
+      }
+    }
+
+    dots.forEach((dot, i) => {
+      dot.addEventListener('click', () => {
+        index = i;
+        updateCarousel();
+      });
+    });
+
+    // Touch / Swipe Logic
+    let startX = 0;
+    const carouselWrapper = document.getElementById('doorCarousel');
+
+    carouselWrapper.addEventListener('touchstart', e => {
+      startX = e.touches[0].clientX;
+    });
+
+    carouselWrapper.addEventListener('touchend', e => {
+      const endX = e.changedTouches[0].clientX;
+      const threshold = 50; 
+
+      if (startX - endX > threshold) {
+        // Swipe Left (Next)
+        if (index < dots.length - 1) {
+          index++;
+          updateCarousel();
+        }
+      } else if (endX - startX > threshold) {
+        // Swipe Right (Prev)
+        if (index > 0) {
+          index--;
+          updateCarousel();
+        }
+      }
+    });
+    
+    updateCarousel();
+  </script>
+
+</body>
+</html>
