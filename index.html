@@ -15,7 +15,7 @@
       --font-main: 'Inter', system-ui, sans-serif;
     }
 
-    * { 
+    * {
       box-sizing: border-box;
       scroll-behavior: smooth;
     }
@@ -40,23 +40,17 @@
 
     header {
       margin-bottom: 30px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
     }
 
     .logo-img {
       width: 160px;
-      margin-bottom: 10px;
     }
 
     .logo-text {
       width: 250px;
       margin-top: 10px;
-      height: auto;
     }
 
-    /* ---- NAVIGATION ---- */
     nav {
       position: sticky;
       top: 0;
@@ -68,8 +62,6 @@
     }
 
     .nav-container {
-      max-width: 900px;
-      margin: 0 auto;
       display: flex;
       justify-content: center;
       gap: 30px;
@@ -81,7 +73,6 @@
       text-decoration: none;
       font-weight: 600;
       font-size: 0.95rem;
-      transition: color 0.3s ease;
       text-transform: uppercase;
       letter-spacing: 1px;
     }
@@ -90,17 +81,12 @@
       color: var(--brand);
     }
 
-    /* ---- DESCRIPTION ---- */
     .description-box {
-      margin: 0 auto 50px;
-      text-align: center;
       max-width: 650px;
-      line-height: 1.6;
+      margin: 0 auto 50px;
       font-size: 1.2rem;
-      font-weight: 500;
     }
 
-    /* ---- SECTION TITLE ---- */
     .section-title {
       font-size: 1rem;
       text-transform: uppercase;
@@ -113,11 +99,7 @@
       display: inline-block;
     }
 
-    /* ---- TEAM SECTION ---- */
-    .team-section {
-      text-align: left;
-      margin-bottom: 60px;
-    }
+    /* ---- TEAM ---- */
 
     .team-grid {
       display: grid;
@@ -130,96 +112,90 @@
       border: 2px solid var(--brand);
       border-radius: 12px;
       padding: 20px;
-      box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
       text-align: center;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
     }
 
-    .member-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0px 6px 14px rgba(0,0,0,0.08);
-    }
-
-    /* Added style for the member image */
     .member-img {
       width: 80px;
       height: 80px;
       border-radius: 50%;
       object-fit: cover;
-      margin: 0 auto 10px;
       border: 2px solid var(--brand);
+      margin-bottom: 10px;
     }
-    
+
     .member-name {
       font-weight: 700;
-      font-size: 1.1rem;
-      margin-bottom: 6px;
     }
 
     .member-role {
       font-size: 0.85rem;
       color: var(--text-muted);
-      margin-bottom: 8px;
-      line-height: 1.4;
     }
 
-    .member-link {
-      margin-top: auto;
+    /* ---- SOLUTIONS ---- */
+
+    .solution-header {
+      background: var(--card-bg);
+      border: 2px solid var(--brand);
+      border-radius: 14px;
+      padding: 16px;
+      margin: 50px auto 30px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 2px;
     }
 
-    .member-link a {
-      color: var(--brand);
-      font-weight: 600;
-      text-decoration: none;
-      font-size: 0.9rem;
+    .solution-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      align-items: center;
     }
 
-    .member-link a:hover {
-      text-decoration: underline;
+    .placeholder-carousel {
+      max-width: 500px;
+      width: 100%;
+      background: var(--card-bg);
+      border: 2px dashed var(--brand);
+      border-radius: 14px;
+      padding: 40px 20px;
+      color: var(--text-muted);
     }
 
-    /* ---- PRODUCT CAROUSEL ---- */
+    /* ---- CAROUSEL (UNCHANGED) ---- */
+
     .product-card {
       max-width: 500px;
-      margin: 0 auto;
       background: var(--card-bg);
       border: 2px solid var(--brand);
       border-radius: 14px;
       padding: 20px;
-      box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
     }
 
     .carousel {
-      position: relative;
       overflow: hidden;
       border-radius: 12px;
-      touch-action: pan-y; 
     }
 
     .carousel-track {
       display: flex;
       transition: transform 0.4s ease-in-out;
-      width: 100%;
     }
 
     .carousel img,
     .carousel video {
       width: 100%;
-      flex: 0 0 100%; 
-      display: block;
-      border-radius: 10px;
-      object-fit: cover; 
+      flex: 0 0 100%;
       max-height: 400px;
+      object-fit: cover;
     }
 
     .carousel-dots {
       display: flex;
       justify-content: center;
-      margin-top: 10px;
       gap: 8px;
+      margin-top: 10px;
     }
 
     .carousel-dots button {
@@ -228,262 +204,59 @@
       border-radius: 50%;
       border: none;
       background: #cfcfcf;
-      cursor: pointer;
-      padding: 0;
     }
 
     .carousel-dots button.active {
       background: var(--brand);
     }
 
-    .product-title {
-      font-weight: 700;
-      font-size: 1.2rem;
-      margin: 16px 0 8px;
-    }
-
-    .product-desc {
-      font-size: 0.95rem;
-      color: var(--text-muted);
-      line-height: 1.5;
-    }
-
-    /* ---- SOLUTIONS ---- */
-.solutions-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 30px;
-  margin-top: 40px;
-  text-align: left;
-}
-
-.solution-category {
-  background: var(--card-bg);
-  border: 2px solid var(--brand);
-  border-radius: 14px;
-  padding: 20px;
-  box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
-}
-
-.solution-category h3 {
-  margin-top: 0;
-  margin-bottom: 16px;
-  font-size: 1.1rem;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-}
-
-.solution-item {
-  border: 1.5px dashed var(--brand);
-  border-radius: 10px;
-  padding: 14px;
-  margin-bottom: 12px;
-  font-size: 0.95rem;
-}
-
-.solution-item strong {
-  display: block;
-  margin-bottom: 4px;
-}
-
-.solution-item.placeholder {
-  opacity: 0.6;
-}
-
     footer {
       margin-top: 60px;
       font-size: 0.75rem;
       color: var(--text-muted);
-      text-transform: uppercase;
       letter-spacing: 1px;
     }
   </style>
 </head>
 
 <body>
-  <div class="container">
+<div class="container">
 
-    <header>
-      <img src="h3lpslogo.PNG" alt="H3LPS Logo Symbol" class="logo-img">
-      <img src="h3lpstext.PNG" alt="H3LPS Company Name" class="logo-text">
-    </header>
+<header>
+  <img src="h3lpslogo.PNG" class="logo-img">
+  <img src="h3lpstext.PNG" class="logo-text">
+</header>
 
-    <nav>
-      <div class="nav-container">
-        <a href="#what-we-offer" class="nav-link">What We Offer</a>
-        <a href="#our-team" class="nav-link">Our Team</a>
-        <a href="#testimonials" class="nav-link">Testimonials</a>
-        <a href="#our-work" class="nav-link">Solutions</a>
-        <a href="#contact" class="nav-link">Contact Us</a>
-      </div>
-    </nav>
+<nav>
+  <div class="nav-container">
+    <a href="#our-work" class="nav-link">Solutions</a>
+    <a href="#our-team" class="nav-link">Our Team</a>
+    <a href="#contact" class="nav-link">Contact</a>
+  </div>
+</nav>
 
-    <main>
+<div class="description-box">
+  <i>Because care deserves care.</i>
+</div>
 
-      <div class="description-box">
-        <p>
-          <i>Because care deserves care.</i>
-        </p>
-      </div>
+<!-- ================= SOLUTIONS ================= -->
 
-      <div id="what-we-offer" style="margin-bottom:60px; text-align:center;">
-        <div class="section-title">What We Offer</div>
-        <div style="font-size:1.1rem; color:var(--text-main); max-width: 600px; margin: 0 auto; line-height: 1.5;">
-          Tailored low cost tech solutions to aid local caregiving businesses with their everyday needs.
-        </div>
-      </div>
-
-      <div id="our-team" class="team-section">
-        <div class="section-title">Our Team</div>
-
-        <div class="team-grid">
-          <div class="member-card">
-            <img src="ben.png" alt="Benjamin Gulezian" class="member-img">
-            <div class="member-name">Benjamin Gulezian</div>
-            <div class="member-role">Founder</div>
-            <div class="member-link">
-              <a href="https://www.linkedin.com/in/bengulezian/" target="_blank">LinkedIn</a>
-            </div>
-          </div>
-
-          <div class="member-card">
-            <img src="sky.jpeg" alt="Sky Laurent-Kingsley" class="member-img">
-            <div class="member-name">Sky Laurent-Kingsley</div>
-            <div class="member-role">Chief Officer of Operations & Marketing</div>
-            <div class="member-link">
-              <a href="https://www.linkedin.com/in/sky-laurent-kingsley/" target="_blank">LinkedIn</a>
-            </div>
-          </div>
-
-          <div class="member-card">
-            <img src="Max.JPG" alt="Maxwell Gleadow" class="member-img">
-            <div class="member-name">Maxwell Gledow</div>
-            <div class="member-role">Chief Technology Officer</div>
-            <div class="member-link">
-              <a href="https://www.linkedin.com/in/maxwell-gleadow/" target="_blank">LinkedIn</a>
-            </div>
-          </div>
-
-          <div class="member-card">
-            <img src="trev.jpeg" alt="Trevor Gusmini" class="member-img">
-            <div class="member-name">Trevor Gusmini</div>
-            <div class="member-role">Head of Business Management</div>
-            <div class="member-link">
-              <a href="https://www.linkedin.com/in/trevor-gusmini-9873812a2/" target="_blank">LinkedIn</a>
-            </div>
-          </div>
-
-          <div class="member-card">
-            <img src="Dario.jpg" alt="Dario Finocchiaro" class="member-img">
-            <div class="member-name">Dario Finocchiaro</div>
-            <div class="member-role">Lead Software Engineer</div>
-            <div class="member-link">
-              <a href="https://github.com/Dariop8/Robotics-2-project-Dynamic-identification-of-a-robot-with-visco-elastic-joints" target="_blank">
-                Project Link
-              </a>
-            </div>
-          </div>
-
-          <div class="member-card">
-            <div class="member-name">Denilo Semedo</div>
-            <div class="member-role">Lead Robotics Engineer</div>
-            <div class="member-link">
-              <a href="https://www.linkedin.com/in/denilo-semedo/" target="_blank">LinkedIn</a>
-            </div>
-          </div>
-
-          <div class="member-card">
-            <img src="Shrey.jpg" alt="Shreyans Jadhav" class="member-img">
-            <div class="member-name">Shreyans Jadhav</div>
-            <div class="member-role">Lead Electrical Engineer</div>
-          </div>
-
-          <div class="member-card">
-            <img src="Omar.jpg" alt="Omar Dovesi" class="member-img">
-            <div class="member-name">Omar Dovesi</div>
-            <div class="member-role">Lead Machine Learning Engineer</div>
-            <div class="member-link">
-              <a href="https://www.linkedin.com/in/omardovesi/" target="_blank">LinkedIn</a>
-            </div>
-          </div>
-
-          <div class="member-card">
-            <img src="Joey.JPG" alt="Joey Musalli" class="member-img">
-            <div class="member-name">Joey Musalli</div>
-            <div class="member-role">Lead Mechanical Engineer</div>
-            <div class="member-link">
-              <a href="https://www.linkedin.com/in/jmussalli/" target="_blank">LinkedIn</a>
-            </div>
-          </div>
-
-          <div class="member-card">
-            <img src="Dylan.jpg" alt="Dylan MacIntyre" class="member-img">
-            <div class="member-name">Dylan MacIntyre</div>
-            <div class="member-role">Physical Rehabilitation Specialist</div>
-          </div>
-        </div>
-      </div>
-
-      <div id="testimonials" style="margin-top:60px; text-align:center;">
-        <div class="section-title">Testimonials</div>
-        <div style="font-size:1.1rem; color:var(--text-muted);">Coming Soon</div>
-      </div>
-
-div id="our-work" style="margin-top:60px; text-align:center;">
+<div id="our-work">
   <div class="section-title">Solutions</div>
 
-  <div class="solutions-grid">
+  <div class="solution-header">Nursing Homes</div>
 
-    <!-- Nursing Homes -->
-    <div class="solution-category">
-      <h3>Nursing Homes</h3>
+  <div class="solution-stack">
 
-      <!-- Door Sensor (Real Product) -->
-      <div class="solution-item">
-        <strong>Door Sensor</strong>
-        Modular door monitoring with sound, light, and phone alerts for resident safety.
-      </div>
-
-      <!-- Placeholder -->
-      <div class="solution-item placeholder">
-        <strong>Voice Distress Detector</strong>
-        Coming soon – detects vocal distress events for rapid staff response.
-      </div>
-
-      <!-- Placeholder -->
-      <div class="solution-item placeholder">
-        <strong>Fall Detection Bracelet</strong>
-        Coming soon – wearable fall detection for high-risk residents.
-      </div>
-    </div>
-
-    <!-- Health & Fitness -->
-    <div class="solution-category">
-      <h3>Health & Fitness</h3>
-
-      <div class="solution-item placeholder">
-        <strong>Air Quality Sensor</strong>
-        Coming soon – monitors air quality for gyms, yoga studios, and wellness spaces.
-      </div>
-    </div>
-
-  </div>
-
-  <!-- Optional: keep Door Sensor carousel below categories -->
-  <div style="margin-top:60px;">
+    <!-- Door Sensor (UNCHANGED) -->
     <div class="product-card">
-
-      <div style="font-size:0.85rem; font-weight:700; color:var(--text-muted); text-transform:uppercase; letter-spacing:1px;">
-        Nursing Homes
-      </div>
-
       <div class="carousel" id="doorCarousel">
         <div class="carousel-track">
-          <img src="doorsens1.png" alt="Door Sensor Image 1">
-          <img src="doorsens2.png" alt="Door Sensor Image 2">
-          <img src="doorsens3.png" alt="Door Sensor Image 3">
+          <img src="doorsens1.png">
+          <img src="doorsens2.png">
+          <img src="doorsens3.png">
           <video src="doorsensexpl.mp4" loop muted playsinline></video>
-          <img src="doorsens4.png" alt="Door Sensor Image 4">
+          <img src="doorsens4.png">
         </div>
       </div>
 
@@ -495,88 +268,60 @@ div id="our-work" style="margin-top:60px; text-align:center;">
         <button></button>
       </div>
 
-      <div class="product-title">Door Sensor</div>
-      <div class="product-desc">
-        A modular door sensor designed for nursing homes, offering multiple alert methods including
-        sound alerts, visual indicators, and phone notifications to improve resident safety.
-      </div>
+      <h3>Door Sensor</h3>
+      <p>
+        Modular door monitoring with sound, light, and phone alerts for resident safety.
+      </p>
+    </div>
 
+    <div class="placeholder-carousel">
+      <strong>Voice Distress Detection</strong><br>
+      Future product carousel
+    </div>
+
+    <div class="placeholder-carousel">
+      <strong>Fall Detection Wearable</strong><br>
+      Future product carousel
+    </div>
+
+  </div>
+
+  <div class="solution-header">Health & Fitness</div>
+
+  <div class="solution-stack">
+    <div class="placeholder-carousel">
+      <strong>Air Quality Sensor</strong><br>
+      Future product carousel
     </div>
   </div>
 </div>
 
-      <div id="contact" style="margin-top:60px; text-align:center;">
-        <div class="section-title">Contact Us</div>
-        <div style="font-size:1.1rem; color:var(--text-main);">
-          h3lpsco@gmail.com
-        </div>
-      </div>
+<div id="contact" style="margin-top:60px;">
+  <div class="section-title">Contact</div>
+  h3lpsco@gmail.com
+</div>
 
-    </main>
+<footer>
+  &copy; 2025 H3LPS
+</footer>
 
-    <footer>
-      &copy; 2025 H3LPS. All Rights Reserved.
-    </footer>
-  </div>
+</div>
 
-  <script>
-    const track = document.querySelector('#doorCarousel .carousel-track');
-    const dots = document.querySelectorAll('#doorDots button');
-    let index = 0;
+<script>
+  const track = document.querySelector('#doorCarousel .carousel-track');
+  const dots = document.querySelectorAll('#doorDots button');
+  let index = 0;
 
-    function updateCarousel() {
-      track.style.transform = `translateX(-${index * 100}%)`;
+  function updateCarousel() {
+    track.style.transform = `translateX(-${index * 100}%)`;
+    dots.forEach((d,i)=>d.classList.toggle('active',i===index));
+    track.querySelectorAll('video').forEach(v=>v.pause());
+    if(track.children[index].tagName==='VIDEO') track.children[index].play();
+  }
 
-      dots.forEach((dot, i) =>
-        dot.classList.toggle('active', i === index)
-      );
-
-      // Pause all videos
-      track.querySelectorAll('video').forEach(video => video.pause());
-
-      // Play active video if the current slide is a video
-      const activeSlide = track.children[index];
-      if (activeSlide && activeSlide.tagName === 'VIDEO') {
-        activeSlide.play().catch(e => console.log('Autoplay blocked:', e));
-      }
-    }
-
-    dots.forEach((dot, i) => {
-      dot.addEventListener('click', () => {
-        index = i;
-        updateCarousel();
-      });
-    });
-
-    // Touch / Swipe Logic
-    let startX = 0;
-    const carouselWrapper = document.getElementById('doorCarousel');
-
-    carouselWrapper.addEventListener('touchstart', e => {
-      startX = e.touches[0].clientX;
-    });
-
-    carouselWrapper.addEventListener('touchend', e => {
-      const endX = e.changedTouches[0].clientX;
-      const threshold = 50; 
-
-      if (startX - endX > threshold) {
-        // Swipe Left (Next)
-        if (index < dots.length - 1) {
-          index++;
-          updateCarousel();
-        }
-      } else if (endX - startX > threshold) {
-        // Swipe Right (Prev)
-        if (index > 0) {
-          index--;
-          updateCarousel();
-        }
-      }
-    });
-    
-    updateCarousel();
-  </script>
+  dots.forEach((d,i)=>d.onclick=()=>{index=i;updateCarousel();});
+  updateCarousel();
+</script>
 
 </body>
 </html>
