@@ -248,6 +248,48 @@
       line-height: 1.5;
     }
 
+    /* ---- SOLUTIONS ---- */
+.solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+  text-align: left;
+}
+
+.solution-category {
+  background: var(--card-bg);
+  border: 2px solid var(--brand);
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
+}
+
+.solution-category h3 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.solution-item {
+  border: 1.5px dashed var(--brand);
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+
+.solution-item strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.solution-item.placeholder {
+  opacity: 0.6;
+}
+
     footer {
       margin-top: 60px;
       font-size: 0.75rem;
@@ -387,56 +429,79 @@
         <div style="font-size:1.1rem; color:var(--text-muted);">Coming Soon</div>
       </div>
 
-<div id="our-work" style="margin-top:60px; text-align:center;">
+div id="our-work" style="margin-top:60px; text-align:center;">
   <div class="section-title">Solutions</div>
 
-  <!-- Solutions Categories -->
-  <div style="max-width:700px; margin: 0 auto 40px; text-align:left;">
-    <ul style="list-style:none; padding:0; font-size:1.05rem; line-height:1.8;">
-      <li><strong>Nursing Homes</strong> – Safety monitoring, door sensors, and staff alerts</li>
-      <li><strong>Health & Fitness</strong> – Environmental monitoring for gyms & yoga studios</li>
-      <li><strong>Education (K-12 & Daycares)</strong> – Safety, access awareness, and space monitoring</li>
-      <li><strong>Pet Care Facilities</strong> – Monitoring for kennels, boarding, and vet clinics</li>
-      <li><strong>Rehabilitation Centers</strong> – Patient safety and movement awareness</li>
-    </ul>
-  </div>
+  <div class="solutions-grid">
 
-  <!-- Nursing Home Solution -->
-  <div class="product-card">
+    <!-- Nursing Homes -->
+    <div class="solution-category">
+      <h3>Nursing Homes</h3>
 
-    <div style="font-size:0.85rem; font-weight:700; color:var(--text-muted); text-transform:uppercase; letter-spacing:1px;">
-      Nursing Homes
-    </div>
+      <!-- Door Sensor (Real Product) -->
+      <div class="solution-item">
+        <strong>Door Sensor</strong>
+        Modular door monitoring with sound, light, and phone alerts for resident safety.
+      </div>
 
-    <div class="carousel" id="doorCarousel">
-      <div class="carousel-track">
-        <img src="doorsens1.png" alt="Door Sensor Image 1">
-        <img src="doorsens2.png" alt="Door Sensor Image 2">
-        <img src="doorsens3.png" alt="Door Sensor Image 3">
-        <video
-          src="doorsensexpl.mp4"
-          loop
-          muted
-          playsinline
-        ></video>
-        <img src="doorsens4.png" alt="Door Sensor Image 4">
+      <!-- Placeholder -->
+      <div class="solution-item placeholder">
+        <strong>Voice Distress Detector</strong>
+        Coming soon – detects vocal distress events for rapid staff response.
+      </div>
+
+      <!-- Placeholder -->
+      <div class="solution-item placeholder">
+        <strong>Fall Detection Bracelet</strong>
+        Coming soon – wearable fall detection for high-risk residents.
       </div>
     </div>
 
-    <div class="carousel-dots" id="doorDots">
-      <button class="active"></button>
-      <button></button>
-      <button></button>
-      <button></button>
-      <button></button>
+    <!-- Health & Fitness -->
+    <div class="solution-category">
+      <h3>Health & Fitness</h3>
+
+      <div class="solution-item placeholder">
+        <strong>Air Quality Sensor</strong>
+        Coming soon – monitors air quality for gyms, yoga studios, and wellness spaces.
+      </div>
     </div>
 
-    <div class="product-title">Door Sensor</div>
-    <div class="product-desc">
-      A modular door sensor designed for nursing homes, offering multiple alert methods including
-      sound alerts, visual indicators, and phone notifications to improve resident safety.
-    </div>
+  </div>
 
+  <!-- Optional: keep Door Sensor carousel below categories -->
+  <div style="margin-top:60px;">
+    <div class="product-card">
+
+      <div style="font-size:0.85rem; font-weight:700; color:var(--text-muted); text-transform:uppercase; letter-spacing:1px;">
+        Nursing Homes
+      </div>
+
+      <div class="carousel" id="doorCarousel">
+        <div class="carousel-track">
+          <img src="doorsens1.png" alt="Door Sensor Image 1">
+          <img src="doorsens2.png" alt="Door Sensor Image 2">
+          <img src="doorsens3.png" alt="Door Sensor Image 3">
+          <video src="doorsensexpl.mp4" loop muted playsinline></video>
+          <img src="doorsens4.png" alt="Door Sensor Image 4">
+        </div>
+      </div>
+
+      <div class="carousel-dots" id="doorDots">
+        <button class="active"></button>
+        <button></button>
+        <button></button>
+        <button></button>
+        <button></button>
+      </div>
+
+      <div class="product-title">Door Sensor</div>
+      <div class="product-desc">
+        A modular door sensor designed for nursing homes, offering multiple alert methods including
+        sound alerts, visual indicators, and phone notifications to improve resident safety.
+      </div>
+
+    </div>
   </div>
 </div>
 
