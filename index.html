@@ -56,7 +56,6 @@
       height: auto;
     }
 
-    /* ---- NAVIGATION ---- */
     nav {
       position: sticky;
       top: 0;
@@ -90,7 +89,6 @@
       color: var(--brand);
     }
 
-    /* ---- DESCRIPTION ---- */
     .description-box {
       margin: 0 auto 50px;
       text-align: center;
@@ -100,7 +98,6 @@
       font-weight: 500;
     }
 
-    /* ---- SECTION TITLE ---- */
     .section-title {
       font-size: 1rem;
       text-transform: uppercase;
@@ -113,7 +110,6 @@
       display: inline-block;
     }
 
-    /* ---- TEAM SECTION ---- */
     .team-section {
       text-align: left;
       margin-bottom: 60px;
@@ -180,10 +176,9 @@
       text-decoration: underline;
     }
 
-    /* ---- PRODUCT CAROUSEL ---- */
     .product-card {
       max-width: 500px;
-      margin: 0 auto 30px; /* added bottom margin */
+      margin: 0 auto 30px;
       background: var(--card-bg);
       border: 2px solid var(--brand);
       border-radius: 14px;
@@ -247,7 +242,6 @@
       line-height: 1.5;
     }
 
-    /* ---- UPDATED SOLUTIONS STYLES ---- */
     .subsection-wrapper {
       margin-top: 40px;
       margin-bottom: 50px;
@@ -257,40 +251,19 @@
     .subsection-title {
       font-size: 1.3rem;
       font-weight: 700;
-      color: #fff; /* White to match section titles context or use --text-main */
+      color: #fff;
       text-transform: uppercase;
       letter-spacing: 2px;
       margin-bottom: 25px;
       text-shadow: 0 1px 2px rgba(0,0,0,0.1);
     }
 
-    .coming-soon-grid {
+    .product-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 20px;
-      max-width: 800px; 
+      max-width: 900px; 
       margin: 0 auto;
-    }
-
-    .solution-item {
-      background: var(--card-bg);
-      border: 1.5px dashed var(--brand);
-      border-radius: 12px;
-      padding: 20px;
-      font-size: 0.95rem;
-      box-shadow: 0px 4px 10px rgba(0,0,0,0.03);
-      text-align: left;
-    }
-
-    .solution-item strong {
-      display: block;
-      margin-bottom: 8px;
-      font-size: 1.05rem;
-      color: var(--text-main);
-    }
-    
-    .solution-item.placeholder {
-      opacity: 0.8;
     }
 
     footer {
@@ -324,9 +297,7 @@
     <main>
 
       <div class="description-box">
-        <p>
-          <i>Because care deserves care.</i>
-        </p>
+        <p><i>Because care deserves care.</i></p>
       </div>
 
       <div id="what-we-offer" style="margin-bottom:60px; text-align:center;">
@@ -338,7 +309,6 @@
 
       <div id="our-team" class="team-section">
         <div class="section-title">Our Team</div>
-
         <div class="team-grid">
           <div class="member-card">
             <img src="ben.png" alt="Benjamin Gulezian" class="member-img">
@@ -348,7 +318,6 @@
               <a href="https://www.linkedin.com/in/bengulezian/" target="_blank">LinkedIn</a>
             </div>
           </div>
-
           <div class="member-card">
             <img src="sky.jpeg" alt="Sky Laurent-Kingsley" class="member-img">
             <div class="member-name">Sky Laurent-Kingsley</div>
@@ -357,7 +326,6 @@
               <a href="https://www.linkedin.com/in/sky-laurent-kingsley/" target="_blank">LinkedIn</a>
             </div>
           </div>
-
           <div class="member-card">
             <img src="Max.JPG" alt="Maxwell Gleadow" class="member-img">
             <div class="member-name">Maxwell Gledow</div>
@@ -366,7 +334,6 @@
               <a href="https://www.linkedin.com/in/maxwell-gleadow/" target="_blank">LinkedIn</a>
             </div>
           </div>
-
           <div class="member-card">
             <img src="trev.jpeg" alt="Trevor Gusmini" class="member-img">
             <div class="member-name">Trevor Gusmini</div>
@@ -375,18 +342,14 @@
               <a href="https://www.linkedin.com/in/trevor-gusmini-9873812a2/" target="_blank">LinkedIn</a>
             </div>
           </div>
-
           <div class="member-card">
             <img src="Dario.jpg" alt="Dario Finocchiaro" class="member-img">
             <div class="member-name">Dario Finocchiaro</div>
             <div class="member-role">Lead Software Engineer</div>
             <div class="member-link">
-              <a href="https://github.com/Dariop8/Robotics-2-project-Dynamic-identification-of-a-robot-with-visco-elastic-joints" target="_blank">
-                Project Link
-              </a>
+              <a href="https://github.com/Dariop8/Robotics-2-project-Dynamic-identification-of-a-robot-with-visco-elastic-joints" target="_blank">Project Link</a>
             </div>
           </div>
-
           <div class="member-card">
             <img src="Denilo.jpg" alt="Denilo Semedo" class="member-img">
             <div class="member-name">Denilo Semedo</div>
@@ -395,13 +358,11 @@
               <a href="https://www.linkedin.com/in/denilo-semedo/" target="_blank">LinkedIn</a>
             </div>
           </div>
-
           <div class="member-card">
             <img src="Shrey.jpg" alt="Shreyans Jadhav" class="member-img">
             <div class="member-name">Shreyans Jadhav</div>
             <div class="member-role">Lead Electrical Engineer</div>
           </div>
-
           <div class="member-card">
             <img src="Omar.jpg" alt="Omar Dovesi" class="member-img">
             <div class="member-name">Omar Dovesi</div>
@@ -410,7 +371,6 @@
               <a href="https://www.linkedin.com/in/omardovesi/" target="_blank">LinkedIn</a>
             </div>
           </div>
-
           <div class="member-card">
             <img src="Joey.JPG" alt="Joey Musalli" class="member-img">
             <div class="member-name">Joey Musalli</div>
@@ -419,7 +379,6 @@
               <a href="https://www.linkedin.com/in/jmussalli/" target="_blank">LinkedIn</a>
             </div>
           </div>
-
           <div class="member-card">
             <img src="Dylan.jpg" alt="Dylan MacIntyre" class="member-img">
             <div class="member-name">Dylan MacIntyre</div>
@@ -440,39 +399,53 @@
           <div class="subsection-title">For Nursing Homes</div>
 
           <div class="product-card">
-            <div class="carousel" id="doorCarousel">
+            <div class="carousel">
               <div class="carousel-track">
-                <img src="doorsens1.png" alt="Door Sensor Image 1">
-                <img src="doorsens2.png" alt="Door Sensor Image 2">
-                <img src="doorsens3.png" alt="Door Sensor Image 3">
+                <img src="doorsens1.png" alt="Door Sensor 1">
+                <img src="doorsens2.png" alt="Door Sensor 2">
+                <img src="doorsens3.png" alt="Door Sensor 3">
                 <video src="doorsensexpl.mp4" loop muted playsinline></video>
-                <img src="doorsens4.png" alt="Door Sensor Image 4">
+                <img src="doorsens4.png" alt="Door Sensor 4">
               </div>
             </div>
-
-            <div class="carousel-dots" id="doorDots">
-              <button class="active"></button>
-              <button></button>
-              <button></button>
-              <button></button>
-              <button></button>
+            <div class="carousel-dots">
+              <button class="active"></button><button></button><button></button><button></button><button></button>
             </div>
-
             <div class="product-title">Door Sensor</div>
             <div class="product-desc">
-              A modular door sensor designed for nursing homes, offering multiple alert methods including
-              sound alerts, visual indicators, and phone notifications to improve resident safety.
+              Modular door sensor offering multiple alert methods including sound alerts, visual indicators, and phone notifications.
             </div>
           </div>
 
-          <div class="coming-soon-grid">
-            <div class="solution-item placeholder">
-              <strong>Fall Detection Bracelet</strong>
-              Coming soon – wearable fall detection for high-risk residents to ensure rapid assistance.
+          <div class="product-grid">
+            <div class="product-card">
+              <div class="carousel">
+                <div class="carousel-track">
+                  <img src="Bracelet1.jpg" alt="Bracelet 1">
+                  <video src="Braceletvid.mp4" loop muted playsinline></video>
+                  <img src="Bracelet2.PNG" alt="Bracelet 2">
+                </div>
+              </div>
+              <div class="carousel-dots">
+                <button class="active"></button><button></button><button></button>
+              </div>
+              <div class="product-title">Fall Detection Bracelet</div>
+              <div class="product-desc">Wearable fall detection bracelet for high-risk residents to ensure rapid assistance.</div>
             </div>
-            <div class="solution-item placeholder">
-              <strong>Voice Distress Detector</strong>
-              Coming soon – detects vocal distress events (help keywords and tone) for immediate staff response.
+
+            <div class="product-card">
+              <div class="carousel">
+                <div class="carousel-track">
+                  <img src="VoiceSens1.JPG" alt="Voice Sensor 1">
+                  <video src="Voicesensvid.mp4" loop muted playsinline></video>
+                  <img src="VoiceSens2.jpg" alt="Voice Sensor 2">
+                </div>
+              </div>
+              <div class="carousel-dots">
+                <button class="active"></button><button></button><button></button>
+              </div>
+              <div class="product-title">Voice Distress Detector</div>
+              <div class="product-desc">Detects vocal distress events for immediate staff response.</div>
             </div>
           </div>
         </div>
@@ -480,87 +453,92 @@
         <div class="subsection-wrapper" style="border-top: 1px solid rgba(255,255,255,0.3); padding-top: 40px;">
           <div class="subsection-title">For Fitness Studios</div>
 
-          <div class="coming-soon-grid">
-            <div class="solution-item placeholder">
-              <strong>Air Quality Sensor</strong>
-              Coming soon – monitors CO2 and particulate matter for gyms, yoga studios, and wellness spaces to ensure a healthy breathing environment.
+          <div class="product-card">
+            <div class="carousel">
+              <div class="carousel-track">
+                <img src="AirSens1.JPG" alt="Air Sensor 1">
+                <img src="AirSens2.PNG" alt="Air Sensor 2">
+                <img src="AirSens3.PNG" alt="Air Sensor 3">
+              </div>
             </div>
+            <div class="carousel-dots">
+              <button class="active"></button><button></button><button></button>
+            </div>
+            <div class="product-title">Air Quality Sensor</div>
+            <div class="product-desc">Monitors CO2 and particulate matter for wellness spaces to ensure a healthy environment.</div>
           </div>
         </div>
-
       </div>
 
       <div id="contact" style="margin-top:60px; text-align:center;">
         <div class="section-title">Contact Us</div>
-        <div style="font-size:1.1rem; color:var(--text-main);">
-          h3lpsco@gmail.com
-        </div>
+        <div style="font-size:1.1rem; color:var(--text-main);">h3lpsco@gmail.com</div>
       </div>
 
     </main>
 
-    <footer>
-      &copy; 2025 H3LPS. All Rights Reserved.
-    </footer>
+    <footer>&copy; 2025 H3LPS. All Rights Reserved.</footer>
   </div>
 
   <script>
-    const track = document.querySelector('#doorCarousel .carousel-track');
-    const dots = document.querySelectorAll('#doorDots button');
-    let index = 0;
+    // Universal Carousel Logic
+    const allCarousels = document.querySelectorAll('.product-card');
 
-    function updateCarousel() {
-      track.style.transform = `translateX(-${index * 100}%)`;
+    allCarousels.forEach((card) => {
+      const track = card.querySelector('.carousel-track');
+      const dots = card.querySelectorAll('.carousel-dots button');
+      const carouselWrapper = card.querySelector('.carousel');
+      let index = 0;
 
-      dots.forEach((dot, i) =>
-        dot.classList.toggle('active', i === index)
-      );
+      function updateCarousel() {
+        track.style.transform = `translateX(-${index * 100}%)`;
 
-      // Pause all videos
-      track.querySelectorAll('video').forEach(video => video.pause());
+        dots.forEach((dot, i) =>
+          dot.classList.toggle('active', i === index)
+        );
 
-      // Play active video if the current slide is a video
-      const activeSlide = track.children[index];
-      if (activeSlide && activeSlide.tagName === 'VIDEO') {
-        activeSlide.play().catch(e => console.log('Autoplay blocked:', e));
+        // Pause all videos in this track
+        track.querySelectorAll('video').forEach(video => video.pause());
+
+        // Play active video if it is the current slide
+        const activeSlide = track.children[index];
+        if (activeSlide && activeSlide.tagName === 'VIDEO') {
+          activeSlide.play().catch(e => console.log('Autoplay blocked:', e));
+        }
       }
-    }
 
-    dots.forEach((dot, i) => {
-      dot.addEventListener('click', () => {
-        index = i;
-        updateCarousel();
+      dots.forEach((dot, i) => {
+        dot.addEventListener('click', () => {
+          index = i;
+          updateCarousel();
+        });
       });
-    });
 
-    // Touch / Swipe Logic
-    let startX = 0;
-    const carouselWrapper = document.getElementById('doorCarousel');
+      // Touch / Swipe Logic
+      let startX = 0;
+      carouselWrapper.addEventListener('touchstart', e => {
+        startX = e.touches[0].clientX;
+      }, { passive: true });
 
-    carouselWrapper.addEventListener('touchstart', e => {
-      startX = e.touches[0].clientX;
-    });
+      carouselWrapper.addEventListener('touchend', e => {
+        const endX = e.changedTouches[0].clientX;
+        const threshold = 50; 
 
-    carouselWrapper.addEventListener('touchend', e => {
-      const endX = e.changedTouches[0].clientX;
-      const threshold = 50; 
-
-      if (startX - endX > threshold) {
-        // Swipe Left (Next)
-        if (index < dots.length - 1) {
-          index++;
-          updateCarousel();
+        if (startX - endX > threshold) {
+          if (index < dots.length - 1) {
+            index++;
+            updateCarousel();
+          }
+        } else if (endX - startX > threshold) {
+          if (index > 0) {
+            index--;
+            updateCarousel();
+          }
         }
-      } else if (endX - startX > threshold) {
-        // Swipe Right (Prev)
-        if (index > 0) {
-          index--;
-          updateCarousel();
-        }
-      }
+      });
+      
+      updateCarousel();
     });
-    
-    updateCarousel();
   </script>
 
 </body>
